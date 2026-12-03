@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="ポーカーのポジション(UTG・HJ・CO・BTN・SB・BB)の名前と、あとから行動する席が有利な理由、席ごとの考え方を解説。">
+<title>ポジションの考え方 | スタックホールデム</title>
+<link rel="canonical" href="https://stack-poker.com/position.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="STACK HOLDEM">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:title" content="ポジションの考え方 | スタックホールデム（STACK HOLDEM）">
+<meta property="og:description" content="ポーカーのポジション(UTG・HJ・CO・BTN・SB・BB)の名前と、あとから行動する席が有利な理由、席ごとの考え方を解説。">
+<meta property="og:url" content="https://stack-poker.com/position.html">
+<meta property="og:image" content="https://stack-poker.com/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://stack-poker.com/og.jpg">
+<style>
+  :root { color-scheme: dark; }
+  body { margin: 0; background: #0b1230; color: #e8ecf6; font-family: "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Noto Sans JP", system-ui, sans-serif; line-height: 1.8; }
+  main { max-width: 720px; margin: 0 auto; padding: 24px 16px 48px; }
+  h1 { font-size: 22px; color: #f2d08a; margin: 0 0 4px; }
+  h2 { font-size: 17px; color: #f2d08a; margin: 30px 0 8px; border-bottom: 1px solid rgba(224,176,74,.4); padding-bottom: 4px; }
+  h3 { font-size: 15px; color: #f2d08a; margin: 20px 0 4px; }
+  p, li, dd { font-size: 15px; }
+  ul, ol { padding-left: 22px; }
+  .tw { overflow-x: auto; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; margin: 8px 0; }
+  th, td { border: 1px solid rgba(224,176,74,.35); padding: 6px 8px; text-align: left; vertical-align: top; }
+  th { background: rgba(224,176,74,.12); color: #f2d08a; white-space: nowrap; }
+  .meta { color: #a5aec8; font-size: 13px; }
+  .note { background: rgba(255,200,80,.1); border: 1px solid rgba(255,200,80,.4); border-radius: 8px; padding: 8px 12px; font-size: 14px; }
+  .play { display: inline-block; margin: 10px 0; padding: 10px 22px; border-radius: 999px; background: linear-gradient(#f6dc9a,#d9a53c); color: #2a1c05; font-weight: 700; text-decoration: none; }
+  a { color: #f2d08a; }
+  nav.links { display:flex; flex-wrap:wrap; gap:6px 14px; font-size:14px; margin:0 0 18px; }
+  footer { margin-top:36px; border-top:1px solid rgba(224,176,74,.3); padding-top:12px; font-size:13px; color:#a5aec8; line-height:2; }
+  dt { font-weight:700; color:#f2d08a; margin-top:14px; }
+  dd { margin:2px 0 0 0; }
+  .next { margin-top: 28px; padding: 10px 12px; border: 1px solid rgba(224,176,74,.35); border-radius: 8px; }
+</style>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2456327092442107" crossorigin="anonymous"></script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-0635GWNCX1"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-0635GWNCX1', { send_page_view: true });
+  </script>
+</head>
+<body>
+<main>
+<nav class="links"><a href="/">ゲームをはじめる</a><a href="guide.html">遊び方</a><a href="rules.html">ルール</a><a href="hands.html">役の強さ</a><a href="position.html">ポジション</a><a href="beginner.html">初心者の考え方</a><a href="fast-fold.html">ファストフォールド</a><a href="tournament.html">トーナメント</a><a href="glossary.html">用語集</a><a href="news.html">お知らせ</a><a href="faq.html">よくある質問</a><a href="about.html">運営者情報</a><a href="privacy.html">プライバシーポリシー</a></nav>
+<h1>ポジションの考え方</h1>
+<p class="meta">スタックホールデム ポーカー講座 ・ 最終更新 2026年12月3日</p>
+
+<p>ポーカーでは、同じ手札でも「どの席に座っているか」で強さが変わります。あとから行動する人は、前の人が何をしたかを見てから決められるからです。この席の場所を<b>ポジション</b>と呼びます。初心者がいちばん早く上達する近道は、役を覚えることの次に、ポジションを意識することです。</p>
+
+<h2>6人テーブルの席の名前</h2>
+<div class="tw"><table>
+<tr><th>名前</th><th>場所</th><th>プリフロップの順番</th><th>フロップからの順番</th></tr>
+<tr><td>UTG(アンダー・ザ・ガン)</td><td>BB の左隣</td><td>1番目</td><td>3番目</td></tr>
+<tr><td>HJ(ハイジャック)</td><td>UTG の左隣</td><td>2番目</td><td>4番目</td></tr>
+<tr><td>CO(カットオフ)</td><td>ボタンの右隣</td><td>3番目</td><td>5番目</td></tr>
+<tr><td>BTN(ボタン)</td><td>ディーラーの印</td><td>4番目</td><td>最後</td></tr>
+<tr><td>SB(スモールブラインド)</td><td>ボタンの左隣</td><td>5番目</td><td>1番目</td></tr>
+<tr><td>BB(ビッグブラインド)</td><td>SB の左隣</td><td>最後</td><td>2番目</td></tr>
+</table></div>
+<p>8人のトーナメントでは、UTG と HJ のあいだに UTG+1 と LJ(ロージャック)が入ります。スタックホールデムの卓では、席の札にこの名前が出ます。</p>
+
+<h2>あとから行動する人が有利な理由</h2>
+<ol>
+<li><b>情報が多い</b>: 相手がチェックしたのか、ベットしたのかを見てから決められます。</li>
+<li><b>ポットの大きさを決められる</b>: 強い手なら大きく、そこそこの手ならチェックで小さく、と自分で選べます。</li>
+<li><b>無料でカードを見られる</b>: 相手がチェックしたら、自分もチェックして次のカードを無料で見られます。</li>
+<li><b>ブラフが通りやすい</b>: 全員がチェックで回ってきたら、相手は弱いことが多く、ベットで降ろしやすくなります。</li>
+</ol>
+<p>フロップからリバーまで、いつも最後に行動できるのはボタンだけです。ボタンは、6つの席の中でいちばん有利な席です。</p>
+
+<h2>席ごとの考え方</h2>
+<h3>UTG・HJ(早い席)</h3>
+<p>うしろにまだ4〜5人が残っています。そのだれかが強い手を持っている割合は高く、しかもフロップからは自分が先に行動することが多くなります。参加する手札は強いものだけに絞ります。目安は、大きいペア・A と大きいカードの組み合わせ・同じスートの絵札どうしです。</p>
+<h3>CO・BTN(遅い席)</h3>
+<p>うしろに残る人が少なく、フロップからも有利なので、参加する手札を広げられます。前の全員が降りていれば、小さいペア、同じスートで数字が続く2枚(7♠ 6♠ など)、A と小さいカードの同じスートなども、レイズで参加できます。ブラインドの2人を降ろせば、それだけで SB と BB の分が手に入ります。</p>
+<h3>SB</h3>
+<p>すでに半分出しているので安く参加できそうに見えますが、フロップからはいつも最初に行動するいちばん不利な席です。「安いから」とコールで参加するのは、長い目で見ると損になりやすいです。参加するならレイズ、迷うなら降りる、がかんたんで強い方針です。</p>
+<h3>BB</h3>
+<p>すでに 1BB 出しているので、相手の小さいレイズにはほかの席より安くコールできます。そのぶん、広い手札で守れます。ただし、フロップからは相手より先に行動することが多いので、弱いペアで大きなポットにしないよう気をつけます。</p>
+
+<h2>インポジションとアウトオブポジション</h2>
+<p>相手よりあとに行動できる状態を<b>インポジション(IP)</b>、先に行動しなければならない状態を<b>アウトオブポジション(OOP)</b>と呼びます。同じ A♦ J♣ でも、ボタンから参加して IP で戦うのと、UTG から参加して OOP で戦うのとでは、勝ちやすさが大きく違います。</p>
+
+<h2>今日から使える3つの決まり</h2>
+<ol>
+<li>早い席では、迷う手札は降りる。</li>
+<li>ボタンとカットオフでは、前の全員が降りていたら、少し広くレイズで参加する。</li>
+<li>スモールブラインドでは、コールだけで参加しない。</li>
+</ol>
+<p>手札ごとの目安は、<a href="beginner.html">初心者の考え方</a>の表にまとめています。</p>
+
+<p><a class="play" href="/">無料で遊んでみる</a></p>
+<div class="next"><b>次に読む</b><ul><li><a href="beginner.html">初心者の考え方</a></li><li><a href="fast-fold.html">ファストフォールドとは</a></li></ul></div>
+<footer>スタックホールデム ・ 完全無料のテキサスホールデム(ベータ版) ・ 運営: Stack Lab合同会社<br><a href="/">ゲームをはじめる</a> ・ <a href="guide.html">遊び方</a> ・ <a href="rules.html">ルール</a> ・ <a href="hands.html">役の強さ</a> ・ <a href="position.html">ポジション</a> ・ <a href="beginner.html">初心者の考え方</a> ・ <a href="fast-fold.html">ファストフォールド</a> ・ <a href="tournament.html">トーナメント</a> ・ <a href="glossary.html">用語集</a> ・ <a href="news.html">お知らせ</a> ・ <a href="faq.html">よくある質問</a> ・ <a href="about.html">運営者情報</a> ・ <a href="privacy.html">プライバシーポリシー</a> ・ <a href="https://forms.gle/eThkuMAMHq4MTBRWA" rel="noopener" target="_blank">お問い合わせ</a></footer>
+</main>
+</body>
+</html>
