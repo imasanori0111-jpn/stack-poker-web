@@ -1,0 +1,1 @@
+const a=111,E={stack:"stack-poker-game112",exchange:"stack-poker-game112",clientExchange:"stack-poker-game111",rate:"game",admobRate:"admob",script:"game112",notify:"game-notify112"};export{a as G,E as a};
